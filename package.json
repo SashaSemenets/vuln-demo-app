@@ -1,0 +1,19 @@
+{
+  "name": "vuln-demo-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable Node.js/Express/MongoDB/GraphQL/OAuth2 demo app for manual verification of the 14 generated pentest scenarios (Section 3.5 of the paper)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "apollo-server-express": "^3.13.0",
+    "express": "^4.19.2",
+    "graphql": "^16.8.1",
+    "mongoose": "^7.6.3",
+    "lodash.merge": "4.6.2",
+    "jsonwebtoken": "^9.0.0",
+    "cookie-parser": "^1.4.6"
+  }
+}
